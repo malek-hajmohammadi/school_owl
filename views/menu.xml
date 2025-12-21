@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="action_owl_hello_world" model="ir.actions.client">
+        <field name="name">OWL Hello World</field>
+        <field name="tag">helloword</field>
+    </record>
+
+    <menuitem id="menu_owl_root" name="OWL Course"/>
+
+    <menuitem
+        id="menu_owl_hello_world"
+        name="Hello World"
+        parent="menu_owl_root"
+        action="action_owl_hello_world"
+    />
+
+</odoo>

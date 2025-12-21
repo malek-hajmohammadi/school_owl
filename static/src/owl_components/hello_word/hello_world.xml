@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="school_owl.HelloWorld">
+        <div style="padding: 24px;">
+            <h1>سلام دنیا👋</h1>
+            <p>اولین مثال owl</p>
+        </div>
+    </t>
+
+</templates>
