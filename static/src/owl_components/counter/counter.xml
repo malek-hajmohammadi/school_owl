@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="school_counter">
+        <div class="m-2 p-2 border d-inline-block">
+            <button class="btn btn-primary m-3" t-on-click="decrement_1">-</button>
+            <span class="m-2">Counter: <t t-esc="state.counter1"/></span>
+            <button class="btn btn-primary" t-on-click="increment_1">+</button>
+        </div>
+        <div class="m-2 p-2 border d-inline-block">
+            <button class="btn btn-primary m-3" t-on-click="decrement_2">-</button>
+            <span class="m-2">Counter: <t t-esc="state.counter2"/></span>
+            <button class="btn btn-primary" t-on-click="increment_2">+</button>
+        </div>
+
+    </t>
+
+</templates>
