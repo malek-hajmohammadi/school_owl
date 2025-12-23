@@ -22,6 +22,7 @@ Long description of module's purpose
         "web.assets_backend": [
             "school_owl/static/src/**/*.js",
             "school_owl/static/src/**/*.xml",
+            "school_owl/static/src/**/*.css",
         ],
     },
 

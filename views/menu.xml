@@ -11,6 +11,11 @@
         <field name="tag">school_owl_counter</field>
     </record>
 
+    <record id="action_owl_state_samples" model="ir.actions.client">
+        <field name="name">state samples</field>
+        <field name="tag">school_state_samples</field>
+    </record>
+
     <menuitem id="menu_owl_root" name="OWL Course"/>
 
     <menuitem
@@ -24,6 +29,12 @@
         name="counter"
         parent="menu_owl_root"
         action="action_owl_counter"
+    />
+    <menuitem
+        id="menu_owl_state_samples"
+        name="state samples"
+        parent="menu_owl_root"
+        action="action_owl_state_samples"
     />
 
 </odoo>

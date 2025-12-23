@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="school_state_samples_template">
+
+        <div class="ms-3">
+            <div class="ss_input_group">
+                <label>قیمت:</label>
+                <input type="number" t-model.number="state.price"/>
+            </div>
+            <div class="ss_input_group">
+                <label>مقدار:</label>
+                <input type="number" t-model.number="state.quantity"/>
+            </div>
+            <div>
+                <strong>جمع:</strong>
+                <t t-esc="total"/>
+            </div>
+
+
+            <div style="height:100px">
+            </div>
+            <!--            sample2-->
+            <h3>sample 2</h3>
+
+            <div class="ss_input_group">
+                <label>تخفیف:</label>
+                <input type="number" t-model.number="state.discount"/>
+            </div>
+
+            <ul>
+                <li>Product A: <t t-esc="discountPriceA"/></li>
+                <li>Product B: <t t-esc="discountPriceB"/></li>
+
+            </ul>
+
+            <div style="height:100px">
+            </div>
+            <!--            sample3-->
+            <h3>sample 3</h3>
+            <div class="ss_input_group">
+
+            <select t-on-change="onColorChange">
+                <option value="red">Red</option>
+                <option value="blue">Blue</option>
+                <option value="green">Green</option>
+                <option value="yellow">Yellow</option>
+            </select>
+
+                <div t-att-style="'background-color:'+state.color">
+                Owl Components
+            </div>
+            </div>
+
+
+
+
+
+
+        </div>
+
+        <!--        <div class="m-2 p-2 border d-inline-block">-->
+        <!--            <button class="btn btn-primary m-3" t-on-click="decrement_1">-</button>-->
+        <!--            <span class="m-2">Counter: <t t-esc="state.counter1"/></span>-->
+        <!--            <button class="btn btn-primary" t-on-click="increment_1">+</button>-->
+        <!--        </div>-->
+        <!--        <div class="m-2 p-2 border d-inline-block">-->
+        <!--            <button class="btn btn-primary m-3" t-on-click="decrement_2">-</button>-->
+        <!--            <span class="m-2">Counter: <t t-esc="state.counter2"/></span>-->
+        <!--            <button class="btn btn-primary" t-on-click="increment_2">+</button>-->
+        <!--        </div>-->
+
+    </t>
+
+</templates>
