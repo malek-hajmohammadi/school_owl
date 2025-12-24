@@ -29,7 +29,7 @@ export class StateSamples extends Component {
         return 100-(100*this.state.discount/100)
     }
     get discountPriceB(){
-        return 200-(100*this.state.discount/100)
+        return 200-(200*this.state.discount/100)
     }
 
     /*-----sample 3 --------*/

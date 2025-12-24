@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="owl_discount_template">
+        <div class="ms-3">
+            <div class="ss_input_group">
+                <label>تخفیف:</label>
+                <input type="number"
+                       t-att-value="props.discount"
+                       t-on-input="onDiscountInput"
+                />
+
+            </div>
+
+            <ul>
+                <li>Product A: <t t-esc="100-(100*props.discount/100)"/></li>
+                <li>Product B: <t t-esc="200-(100*props.discount/100)"/></li>
+
+            </ul>
+
+        </div>
+    </t>
+</templates>

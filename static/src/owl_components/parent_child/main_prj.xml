@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="school_main_prj_template">
+        <PriceCalculator
+                price="state.price"
+                quantity="state.quantity"
+                total="total"
+
+
+                onPriceChange.bind="updatePrice"
+                onQuantityChange.bind="updateQuantity"
+
+        />
+
+         <div style="height:100px">
+            </div>
+            <!--            sample2-->
+            <h3>sample 2</h3>
+
+        <Discount
+                discount="state.discount"
+
+                onDiscountChange.bind="updateDiscount"
+        />
+
+         <div style="height:100px">
+            </div>
+            <!--            sample2-->
+            <h3>sample 2</h3>
+
+        <ColorBox
+                color="state.color"
+                onColorChange.bind="updateColor"
+
+        />
+
+
+    </t>
+</templates>

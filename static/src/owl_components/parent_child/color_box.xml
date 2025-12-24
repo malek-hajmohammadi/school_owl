@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="owl_color_template">
+        <div class="ms-3">
+
+            <div class="ss_input_group">
+
+            <select t-on-change="onChange">
+                <option value="red">Red</option>
+                <option value="blue">Blue</option>
+                <option value="green">Green</option>
+                <option value="yellow">Yellow</option>
+            </select>
+
+                <div t-att-style="'background-color:'+props.color">
+                Owl Components
+            </div>
+            </div>
+
+        </div>
+    </t>
+</templates>
