@@ -2,7 +2,10 @@
 <odoo>
 
 
-    <menuitem id="menu_owl_root" name="OWL Course">
+    <menuitem id="menu_owl_root"
+              name="OWL Course"
+              web_icon="school_owl,static/description/icon.png"
+    >
         <menuitem id="menu_basic_samples" name=" basic samples" sequence="1"/>
     </menuitem>
 
@@ -35,5 +38,14 @@
         sequence="4"
         action="action_owl_main_prj"
     />
+     <menuitem
+        id="menu_discount_effect"
+        name="discount effect"
+        parent="menu_basic_samples"
+        sequence="5"
+        action="action_discount_effect"
+    />
+
+
 
 </odoo>

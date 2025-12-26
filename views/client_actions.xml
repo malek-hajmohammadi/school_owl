@@ -21,4 +21,10 @@
         <field name="tag">school_main_prj</field>
     </record>
 
+    <record id="action_discount_effect" model="ir.actions.client">
+        <field name="name">discount effect</field>
+        <field name="tag">school_discount_effect</field>
+    </record>
+
+
 </odoo>
