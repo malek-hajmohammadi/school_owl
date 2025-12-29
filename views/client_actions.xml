@@ -26,5 +26,10 @@
         <field name="tag">school_discount_effect</field>
     </record>
 
+    <record id="action_price_ref" model="ir.actions.client">
+        <field name="name">price ref</field>
+        <field name="tag">school_price_ref</field>
+    </record>
+
 
 </odoo>

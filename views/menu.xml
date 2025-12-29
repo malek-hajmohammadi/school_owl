@@ -45,6 +45,13 @@
         sequence="5"
         action="action_discount_effect"
     />
+    <menuitem
+        id="menu_price_ref"
+        name="price ref"
+        parent="menu_basic_samples"
+        sequence="5"
+        action="action_price_ref"
+    />
 
 
 

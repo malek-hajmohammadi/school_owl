@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="school_price_ref_template">
+         <div class="ms-3">
+            <div class="ss_input_group">
+                <label>قیمت:</label>
+                <input type="number"
+                       t-ref="priceInput"
+                       t-att-value="state.price"
+                       t-on-input="onPriceInput"
+                />
+            </div>
+            <div class="ss_input_group">
+                <label>مقدار:</label>
+                <input type="number"
+                       t-att-value="state.quantity"
+                       t-on-input="onQuantityInput"
+                />
+            </div>
+            <div class="my-2">
+                <strong>جمع:</strong>
+                <t t-esc="total"/>
+            </div>
+
+             <div class="my-2">
+                <button t-on-click="send_to_app">
+                    Send
+
+                </button>
+            </div>
+
+             <div class="my-2">
+                <strong>تعداد دفعات ارسال:</strong>
+                <t t-esc="counter"/>
+            </div>
+
+
+         </div>
+    </t>
+</templates>
+
+
