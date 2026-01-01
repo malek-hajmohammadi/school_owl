@@ -24,17 +24,15 @@
             </div>
 
              <div class="my-2">
-                <button t-on-click="send_to_app">
-                    Send
-
-                </button>
-            </div>
+                 <button t-on-click="send_to_app">
+                     ارسال داده
+                 </button>
+             </div>
 
              <div class="my-2">
-                <strong>تعداد دفعات ارسال:</strong>
-                <t t-esc="counter"/>
-            </div>
-
+                 <strong>تعداد دفعات ارسال</strong>
+                 <t t-esc="send_count"/>
+             </div>
 
          </div>
     </t>

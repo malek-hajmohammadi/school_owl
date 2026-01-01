@@ -1,5 +1,5 @@
 import { Component, useState, useRef, useEffect,onWillStart,onMounted,onWillRender,onRendered,
-          onWillUnmount,onWillPatch,onPatched,onError} from "@odoo/owl";
+    onWillUnmount,onWillUpdateProps,onWillPatch,onPatched,onWillDestroy,onError } from "@odoo/owl";
 import {registry} from "@web/core/registry"
 
 
@@ -19,46 +19,13 @@ export class PriceRef extends Component {
             this.priceInputRef.el.focus();
         },()=>[]);
 
-        onWillStart(()=>{
-            console.log("----------onWillStart---------");
-        });
-
-        onWillRender(()=>{
-            console.log("----------onWillRender-------");
-        });
-        onRendered(()=>{
-            console.log("---------onRendered--------");
-        });
-        onMounted(()=>{
-            console.log("----------onMounted-------");
-        });
-        onWillPatch(()=>{
-            console.log("----------onWillPatch-------");
-        });
-        onPatched(()=>{
-            console.log("-------------onPatched-------");
-            console.log("==================================");
-        });
-        onWillUnmount(()=>{
-            console.log("----------onUnmounted-------");
-        })
-
-        onError((err)=>{
-            console.log(err);
-        })
-
     }
     get total() {
         return this.state.price * this.state.quantity;
     }
 
     onPriceInput(ev) {
-        const new_price=Number(ev.target.value);
-        if (new_price < 0){
-            throw new Error("قیمت نباید منفی باشد!");
-        }
-
-        this.state.price = new_price;
+        this.state.price = Number(ev.target.value);
     }
 
     onQuantityInput(ev) {

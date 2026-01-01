@@ -1,1 +1,1 @@
-from . import models
+from . import owl_student

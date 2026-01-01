@@ -7,52 +7,59 @@
               web_icon="school_owl,static/description/icon.png"
     >
         <menuitem id="menu_basic_samples" name=" basic samples" sequence="1"/>
+        <menuitem id="menu_widget_samples" name=" widget samples" sequence="2">
+            <menuitem
+                    id="menu_owl_student"
+                    name="دانشجویان"
+                    sequence="1"
+                    action="owl_student_window_action"
+            />
+        </menuitem>
     </menuitem>
 
     <menuitem
-        id="menu_owl_hello_world"
-        name="Hello World"
-        parent="menu_basic_samples"
-        sequence="1"
-        action="action_owl_hello_world"
+            id="menu_owl_hello_world"
+            name="Hello World"
+            parent="menu_basic_samples"
+            sequence="1"
+            action="action_owl_hello_world"
     />
     <menuitem
-        id="menu_owl_counter"
-        name="counter"
-        parent="menu_basic_samples"
-        sequence="2"
-        action="action_owl_counter"
+            id="menu_owl_counter"
+            name="counter"
+            parent="menu_basic_samples"
+            sequence="2"
+            action="action_owl_counter"
     />
     <menuitem
-        id="menu_owl_state_samples"
-        name="state samples"
-        parent="menu_basic_samples"
-        sequence="3"
-        action="action_owl_state_samples"
+            id="menu_owl_state_samples"
+            name="state samples"
+            parent="menu_basic_samples"
+            sequence="3"
+            action="action_owl_state_samples"
     />
 
-     <menuitem
-        id="menu_owl_main_prj"
-        name="parent child"
-        parent="menu_basic_samples"
-        sequence="4"
-        action="action_owl_main_prj"
-    />
-     <menuitem
-        id="menu_discount_effect"
-        name="discount effect"
-        parent="menu_basic_samples"
-        sequence="5"
-        action="action_discount_effect"
+    <menuitem
+            id="menu_owl_main_prj"
+            name="parent child"
+            parent="menu_basic_samples"
+            sequence="4"
+            action="action_owl_main_prj"
     />
     <menuitem
-        id="menu_price_ref"
-        name="price ref"
-        parent="menu_basic_samples"
-        sequence="5"
-        action="action_price_ref"
+            id="menu_discount_effect"
+            name="discount effect"
+            parent="menu_basic_samples"
+            sequence="5"
+            action="action_discount_effect"
     />
-
+    <menuitem
+            id="menu_price_ref"
+            name="price ref"
+            parent="menu_basic_samples"
+            sequence="5"
+            action="action_price_ref"
+    />
 
 
 </odoo>

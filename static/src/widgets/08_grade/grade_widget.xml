@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="grade_widget">
+        <button t-on-click="increase">+</button>
+        <t t-esc="state.grade"/>
+        <button t-on-click="decrease">-</button>
+    </t>
+</templates>
