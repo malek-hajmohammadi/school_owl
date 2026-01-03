@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="grade_3_widget">
+        <t t-if="props.readonly">
+            <span t-att-style="'color:'+gradeColor">
+                <t t-esc="props.record.data[props.name]"/>
+
+            </span>
+        </t>
+        <t t-else="">
+            <input type="number"
+               step="1"
+               class="o_input"
+               t-att-value="props.record.data[props.name]"
+               t-att-style="'color:'+gradeColor+';width:100px'"
+               t-ref="input"/>
+        </t>
+
+    </t>
+</templates>
