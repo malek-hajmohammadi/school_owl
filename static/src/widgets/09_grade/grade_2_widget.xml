@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="grade_2_widget">
+        <button t-on-click="increase">+</button>
+        <span
+            t-esc="state.grade"
+            t-att-style="'color:'+gradeColor+';font-weight:bold;'"
+        />
+        <button t-on-click="decrease">-</button>
+        <t t-if="state.error">
+            <div style="color:orange" t-esc="state.error"/>
+        </t>
+    </t>
+</templates>

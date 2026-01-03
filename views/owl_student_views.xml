@@ -11,7 +11,7 @@
                             <field name="name"/>
                             <field name="student_code"/>
                             <field name="age"/>
-                            <field name="grade" widget="grade_widget"/>
+                            <field name="grade" widget="grade_2_widget"/>
 
                         </group>
                         <group>
