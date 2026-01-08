@@ -20,9 +20,19 @@
 
         <Discount
                 discount="state.discount"
-
                 onDiscountChange.bind="updateDiscount"
-        />
+        >
+
+            <t t-if="state.place == 'body'" t-set-slot="body">
+                <b>===========from slot  for body=============</b>
+            </t>
+            <t t-if="state.place == 'header'" t-set-slot="header">
+                <b>===========from slot  for header=============</b>
+            </t>
+
+
+
+        </Discount>
 
          <div style="height:100px">
             </div>

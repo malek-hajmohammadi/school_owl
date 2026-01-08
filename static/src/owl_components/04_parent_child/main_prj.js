@@ -23,7 +23,10 @@ export class MainPrj extends Component {
 
             discount:0,
 
-            color:'green'
+            color:'green',
+
+            place:'body'
+
         })
 
 
